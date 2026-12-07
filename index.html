@@ -1,0 +1,116 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LEVEL UP | Gaming Cafe</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <h2>LEVEL<span>UP.</span></h2>
+
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#setup">Our Setup</a></li>
+                <li><a href="#pricing">Pricing</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <a href="#contact" class="nav-btn">Book Now</a>
+        </nav>
+    </header>
+
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <p class="tag">YOUR GAME. YOUR ARENA.</p>
+            <h1>PLAY HARD.<br><span>LEVEL UP.</span></h1>
+            <p>Experience next-level gaming with powerful PCs,
+               amazing setups and an unbeatable atmosphere.</p>
+            <a href="#pricing" class="main-btn">Explore Plans</a>
+        </div>
+    </section>
+
+    <section class="setup" id="setup">
+        <h2>OUR GAMING <span>ZONE</span></h2>
+        <p class="subtitle">Built for gamers. Designed for champions.</p>
+
+        <div class="cards">
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1593305841991-05c297ba4575?w=700" alt="Gaming PC">
+                <h3>High-End PCs</h3>
+                <p>Powerful gaming machines for smooth gameplay.</p>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1598550476439-6847785fcea6?w=700" alt="Gaming setup">
+                <h3>Pro Gaming Setup</h3>
+                <p>RGB lighting, mechanical keyboards and more.</p>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1603481546238-487240415921?w=700" alt="Gaming equipment">
+                <h3>Console Gaming</h3>
+                <p>Enjoy your favourite console games with friends.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="pricing" id="pricing">
+        <h2>CHOOSE YOUR <span>PLAN</span></h2>
+
+        <div class="price-container">
+            <div class="price-card">
+                <h3>Starter</h3>
+                <h2>Rs. 150</h2>
+                <p>1 Hour Gaming</p>
+                <a href="#contact">Book Now</a>
+            </div>
+
+            <div class="price-card featured">
+                <h3>Gamer</h3>
+                <h2>Rs. 500</h2>
+                <p>4 Hours Gaming</p>
+                <a href="#contact">Book Now</a>
+            </div>
+
+            <div class="price-card">
+                <h3>Pro Player</h3>
+                <h2>Rs. 900</h2>
+                <p>8 Hours Gaming</p>
+                <a href="#contact">Book Now</a>
+            </div>
+        </div>
+        <p class="note">Sample pricing — adjust according to your cafe.</p>
+    </section>
+
+    <section class="contact" id="contact">
+        <h2>READY TO <span>PLAY?</span></h2>
+        <p>Reserve your gaming station today!</p>
+
+        <form id="bookingForm">
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+            <select required>
+                <option value="">Choose a Gaming Plan</option>
+                <option>Starter - 1 Hour</option>
+                <option>Gamer - 4 Hours</option>
+                <option>Pro Player - 8 Hours</option>
+            </select>
+            <button type="submit">Book Your Session</button>
+        </form>
+        <p id="message"></p>
+    </section>
+
+    <footer>
+        <h2>LEVEL<span>UP.</span></h2>
+        <p>Game More. Worry Less.</p>
+        <p>© 2026 LEVEL UP Gaming Cafe. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
